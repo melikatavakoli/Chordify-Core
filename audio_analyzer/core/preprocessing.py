@@ -178,3 +178,21 @@ def preprocess_audio(
         "trim_end": trim_end / sample_rate,
         "preprocessed": True,
     }
+    
+    
+# preprocess_audio()
+    #    |
+    #    v
+#   validate_audio()
+    #    |
+    #    v
+#   resample_audio()
+    #    |
+    #    v
+#   normalize_audio()
+    #    |
+    #    v
+#    trim_silence()
+    #    |
+    #    v
+#   Processed Audio

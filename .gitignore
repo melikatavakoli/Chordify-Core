@@ -6,6 +6,11 @@ __pycache__/
 # C extensions
 *.so
 
+.venv-basic-pitch/
+.coverage
+.pytest_cache/
+__pycache__/
+
 # Distribution / packaging
 .Python
 build/
